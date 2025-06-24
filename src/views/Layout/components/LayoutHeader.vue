@@ -1,3 +1,20 @@
+<script setup>
+import { onMounted,ref} from 'vue'
+import { getCategoryAPI } from "@/apis/Layout"
+
+
+const categoryList = ref([])
+const getCategory = async () => {
+  const res = await getCategoryAPI()
+  console.log(res)
+  categoryList.value = res.result;
+}
+
+onMounted(() => {
+  getCategory()
+})
+</script>
+
 
 <template>
   <header class="app-header">
@@ -6,17 +23,8 @@
         <router-link to="/">小兔鲜</router-link>
       </h1>
       <ul class="app-header-nav">
-        <li class="home" >
-          <router-link to="/" active-class="active">首页</router-link>
-        </li>
-        <li>
-          <router-link to="/">居家</router-link>
-        </li>
-        <li>
-          <router-link to="/">美食</router-link>
-        </li>
-        <li>
-          <router-link to="/">服饰</router-link>
+        <li class="home" v-for="item in categoryList" :key="item.id">
+          <router-link to="/" >{{ item.name }}</router-link>
         </li>
       </ul>
       <div class="search">
