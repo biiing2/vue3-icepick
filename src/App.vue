@@ -1,18 +1,20 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
-import HelloWorld from './components/HelloWorld.vue'
+
 </script>
 
 <template>
   <!-- 一级路由出口组件 -->
-   <RouterView/>
-   <div class="test">
-    test scss
-   </div>
+   <div class="app-container">
+    <RouterView />
+  </div>
 </template>
 
 <style scoped lang="scss">
-.test {
-color:$priceColor;
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5; /* 统一背景色 */
 }
 </style>

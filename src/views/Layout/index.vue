@@ -1,6 +1,28 @@
+<script setup>
+import LayoutNav from './components/LayoutNav.vue'
+import LayoutHeader from './components/LayoutHeader.vue'
+import LayoutFooter from './components/LayoutFooter.vue'
+</script>
+
 <template>
-    <div>首页
-        <!-- 二级路由出口 -->
-        <RouterView/>
-    </div>
+  <div class="main-layout">
+    <LayoutNav />
+    <LayoutHeader />
+    <main class="router-view-container">
+      <RouterView />
+    </main>
+    <LayoutFooter />
+  </div>
 </template>
+
+<style scoped lang="scss">
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.router-view-container {
+  flex: 1;
+  background: #fff; /* 内容区白色背景 */
+}
+</style>
