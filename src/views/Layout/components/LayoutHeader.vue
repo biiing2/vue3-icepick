@@ -1,38 +1,34 @@
 <script setup>
-import { onMounted,ref} from 'vue'
-import { getCategoryAPI } from "@/apis/Layout"
+  import { getCategoryAPI } from '@/apis/layout'
+  import { onMounted, ref } from 'vue'
 
+  const categoryList = ref([])
+  const getCategory = async () => {
+    const res = await getCategoryAPI()
+    categoryList.value = res.result
+  }
 
-const categoryList = ref([])
-const getCategory = async () => {
-  const res = await getCategoryAPI()
-  console.log(res)
-  categoryList.value = res.result;
-}
+  onMounted(() => getCategory())
 
-onMounted(() => {
-  getCategory()
-})
 </script>
 
-
 <template>
-  <header class="app-header">
+  <header class='app-header'>
     <div class="container">
       <h1 class="logo">
-        <router-link to="/">小兔鲜</router-link>
+        <RouterLink to="/">小兔鲜</RouterLink>
       </h1>
       <ul class="app-header-nav">
         <li class="home" v-for="item in categoryList" :key="item.id">
-          <router-link to="/" >{{ item.name }}</router-link>
+          <RouterLink to="/">{{ item.name }}</RouterLink>
         </li>
       </ul>
       <div class="search">
         <i class="iconfont icon-search"></i>
         <input type="text" placeholder="搜一搜">
-      </div>
-      <!-- 购物车 -->
-      <div class="cart">
+        </div>
+      <!-- 头部购物车 -->
+       <div class="cart">
         <RouterLink class="curr" to="/cart">
           <i class="iconfont icon-gouwuchekong"></i>
           <em>0</em> <!-- 购物车数量 -->
@@ -41,12 +37,13 @@ onMounted(() => {
     </div>
   </header>
 </template>
+
+
   
   
 <style scoped lang='scss'>
 .app-header {
   background: #fff;
-
   .container {
     display: flex;
     align-items: center;
