@@ -16,8 +16,11 @@ const categoryStore = useCategoryStore()
           <router-link to="/"></router-link>
         </h1>
       <ul class="app-header-nav">
+        <li class="home">
+          <router-link to="/">首页</router-link>
+        </li>
         <li class="home" v-for="item in categoryStore.categoryList" :key="item.id">
-          <router-link to="/" >{{ item.name }}</router-link>
+         <RouterLink :to="`/category/${item.id}`">{{ item.name }}</RouterLink>
         </li>
       </ul>
 
