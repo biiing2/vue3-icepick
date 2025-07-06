@@ -1,32 +1,13 @@
 <script setup>
-import { getCategoryAPI } from '@/apis/category'
-import { onMounted, ref } from 'vue'
-import { useRoute } from 'vue-router'
-import { getBannerAPI } from "@/apis/home";
+import { useBanner } from './composables/useBaner'
 import GoodsItem from '@/views/Home/components/GoodsItem.vue'
-
-//面包屑
-const categoryData = ref({})
-const route = useRoute()
-const getCategory = async () => {
-    const res = await getCategoryAPI(route.params.id)
-    categoryData.value = res.result
-}
-
-onMounted(() => {
-    getCategory()
-})
-
+import { useCategory } from './composables/useCategory'
 //轮播图
-const bannerList = ref([])
-const getBanner = async () => {
-    const res = await getBannerAPI({distributionSite:2})
-    bannerList.value = res.result
-}
+const { bannerList } = useBanner()
+//分类数据
+const { categoryData } = useCategory()
 
-onMounted(() => {
-    getBanner()
-})
+
 </script>
 
 
@@ -49,6 +30,7 @@ onMounted(() => {
             </el-carousel-item>
         </el-carousel>
         </div>
+
         <!-- 分类数据 -->
         <div class="sub-list">
             <h3>全部分类</h3>
