@@ -1,7 +1,8 @@
 <script setup>
-import { getCategoryFilterAPI } from '@/apis/category'
+import { getCategoryFilterAPI,getSubCategoryAPI } from '@/apis/category'
 import {ref, onMounted} from 'vue'
 import {useRoute} from 'vue-router'
+import GoodsItem from '../Home/components/GoodsItem.vue'
 
 //获取面包屑导航数据
 const route = useRoute()
@@ -12,6 +13,22 @@ const getFilterData = async () => {
 }
 onMounted (()=>{
   getFilterData()
+})
+
+//获取基础列表数据渲染
+const goodList = ref({})
+const reqData = ref({
+  categoryId:route.params.id,
+  page:1,
+  pageSize:20,
+  sortField:'publishTime'
+})
+const getGoodList = async ()=>{
+  const res = await getSubCategoryAPI(reqData.value)
+  goodList.value = res.result.items
+}
+onMounted(()=>{
+  getGoodList()
 })
 </script>
 
@@ -27,13 +44,17 @@ onMounted (()=>{
     </div>
     <div class="sub-container">
       <el-tabs type="border-card">
-    <el-tab-pane label="最新商品">最新商品</el-tab-pane>
-    <el-tab-pane label="最高人气">最高人气</el-tab-pane>
-    <el-tab-pane label="评论最多">评论最多</el-tab-pane>
-  </el-tabs>
-      <div class="body">
+    <el-tab-pane label="最新商品"></el-tab-pane>
+    <el-tab-pane label="最高人气"></el-tab-pane>
+    <el-tab-pane label="评论最多"></el-tab-pane>
+    <div class="body">
          <!-- 商品列表-->
+        <GoodsItem v-for="goods in goodList" :goods="goods" :key="goods.id">
+
+        </GoodsItem>
       </div>
+  </el-tabs>
+      
     </div>
   </div>
 
@@ -54,14 +75,14 @@ onMounted (()=>{
   .body {
     display: flex;
     flex-wrap: wrap;
+    gap:20px;
     padding: 0 10px;
   }
 
   .goods-item {
     display: block;
-    width: 220px;
-    margin-right: 20px;
-    padding: 20px 30px;
+    width: calc((100% - 80px) / 5); // 5个一行
+    padding: 20px 0;
     text-align: center;
 
     img {
