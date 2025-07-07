@@ -78,10 +78,10 @@
                             <el-button size="large" class="btn">加入购物车</el-button>
                         </div>
 
-                    </div>//spec 右边一块
-                </div>  //goods-info 一整个上面详情页
+                    </div>
+                </div>  
 
-                //详情页下面一块
+
                     <div class="goods-footer">
                         <div class="goods-article">
                             <div class="goods-tabs">
