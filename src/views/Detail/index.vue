@@ -1,7 +1,5 @@
 <script setup>
 import DetailHot from '@/views/Detail/components/DetailHot.vue'
-import ImageView from '@/components/ImageView/index.vue'
-import XtxSku from '@/components/XtxSku/index.vue'
 import { getDetail } from '@/apis/detail'
 import { onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
@@ -93,7 +91,7 @@ const skuChange =(sku) => {
                             </div>
 
                         <!-- sku组件 -->
-                            <XtxSku :goods="goods" @change="skuChange"></XtxSku>
+                            <Sku :goods="goods" @change="skuChange"></Sku>
                         <!-- 数据组件 -->
 
                         <!-- 按钮组件 -->
