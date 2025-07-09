@@ -6,7 +6,6 @@ const userStore = useUserStore()
 const router = useRouter()
 
 const confirm = ()=> {
-  console.log('退出') // 检查是否执行
   //清除用户信息
   userStore.clearUserInfo()
   //跳转
