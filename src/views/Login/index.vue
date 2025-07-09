@@ -1,10 +1,15 @@
 <script setup>
 import {ref} from 'vue'
+import {loginAPI} from '@/apis/user'
+import 'element-plus/theme-chalk/el-message.css'
+import { ElMessage } from 'element-plus'
+import { useRouter } from 'vue-router'
+
 //表单校验
 const form = ref({
-    account:'',
-    password:'',
-    agree:true
+    account: '13111111111', // 官方测试账号
+    password: '123456',     // 官方测试密码
+    agree: true
 })
 const rules = {
     account:[
@@ -31,9 +36,18 @@ const rules = {
 
 //统一校验
 const formRef = ref(null)
+const router = useRouter()
 const doLogin = ()=>{
-    formRef.value.validate((valid)=> {
-        console.log(valid);
+    const{account,password} = form.value
+    formRef.value.validate(async(valid)=> {
+        if(valid) {
+            const res = await loginAPI({account,password})
+            // 1. 提示用户
+            ElMessage({ type: 'success', message: '登录成功' })
+            // 2. 跳转首页
+            router.replace({ path: '/' })
+            
+        }
         
     })
 }
