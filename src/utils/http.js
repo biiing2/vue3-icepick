@@ -6,8 +6,8 @@ import { useUserStore } from '@/stores/user'
 import router from '@/router'
 
 const httpInstance = axios.create({
-    baseURL:'http://pcapi-xiaotuxian-front-devtest.itheima.net',
-    timeout:5000
+    baseURL: 'https://pcapi-xiaotuxian-front-devtest.itheima.net',
+    timeout: 10000
 })
 
 // axios请求拦截器
@@ -16,27 +16,33 @@ httpInstance.interceptors.request.use(config => {
     const userStore = useUserStore()
     //2.拼接token
     const token = userStore.userInfo.token
-    if(token){
+    if (token) {
         config.headers.Authorization = `Bearer ${token}`
     }
-    
+
     return config
 }, e => Promise.reject(e))
 
 // axios响应式拦截器
-httpInstance.interceptors.response.use(res => res.data, e => {
+httpInstance.interceptors.response.use(res => {
+    // 确保返回的数据存在
+    if (res && res.data) {
+        return res.data
+    }
+    return res
+}, e => {
     const userStore = useUserStore()
     //错误提示
     ElMessage({
-        type:'warning',
-        message:e.response.data.message
+        type: 'warning',
+        message: e.response?.data?.message || '请求失败'
     })
     //401token失效处理
-    if(e.response.status === 401){
+    if (e.response?.status === 401) {
         userStore.clearUserInfo()
         router.push('/login')
     }
     return Promise.reject(e)
-  })
-  
+})
+
 export default httpInstance

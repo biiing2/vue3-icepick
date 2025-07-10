@@ -29,6 +29,10 @@ const router = createRouter({
           path: 'detail/:id',
           component: Detail
         }
+        // {
+        //   path: 'cart',
+        //   component: () => import('@/views/Cart/index.vue')
+        // }
       ]
     },
     {
@@ -38,9 +42,9 @@ const router = createRouter({
   ],
 
   //路由滚动行为定制
-  scrollBehavior () {
+  scrollBehavior() {
     return {
-      top:0
+      top: 0
     }
   }
 })
