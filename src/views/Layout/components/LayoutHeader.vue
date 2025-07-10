@@ -1,7 +1,6 @@
 <script setup>
-import { useCategoryStore } from '@/stores/category'
-const categoryStore = useCategoryStore()
-
+import LayoutHeaderUl from './LayoutHeaderUl.vue';
+import HeaderCart from './HeaderCart.vue';
 </script>
 
 <template>
@@ -10,25 +9,17 @@ const categoryStore = useCategoryStore()
       <h1 class="logo">
         <RouterLink to="/">小兔鲜</RouterLink>
       </h1>
-      <ul class="app-header-nav">
-        <li class="home">
-          <RouterLink  to="/">首页</RouterLink>
-        </li>
-        <li class="home" v-for="item in categoryStore.categoryList" :key="item.id">
-          <RouterLink active-class="active" :to="`/category/${item.id}`">{{ item.name }}</RouterLink>
-        </li>
-      </ul>
+
+      <LayoutHeaderUl></LayoutHeaderUl>
+
       <div class="search">
         <i class="iconfont icon-search"></i>
         <input type="text" placeholder="搜一搜">
         </div>
+
       <!-- 头部购物车 -->
-       <div class="cart">
-        <RouterLink class="curr" to="/cart">
-          <i class="iconfont icon-gouwuchekong"></i>
-          <em>0</em> <!-- 购物车数量 -->
-        </RouterLink>
-      </div>
+      <HeaderCart></HeaderCart>
+      
     </div>
   </header>
 </template>
@@ -55,32 +46,7 @@ const categoryStore = useCategoryStore()
     }
   }
 
-  .app-header-nav {
-    width: 820px;
-    display: flex;
-    padding-left: 40px;
-    position: relative; //子绝父相
-    z-index: 998; //优先级
-    li {
-      margin-right: 40px;
-      width: 38px;
-      text-align: center;
-      a{
-        font-size: 16px;
-        line-height: 32px;
-        height: 32px;
-        display: inline-block;
-        &:hover {
-          color: $xtxColor;
-          border-bottom: 1px solid $xtxColor;
-        }
-      }
-      .active {
-        color:$xtxColor;
-        border-bottom: 1px solid $xtxColor;
-      }
-    }
-  }
+  
 
   .search {
     width: 170px;
