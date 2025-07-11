@@ -29,7 +29,8 @@ export const useCartStore = defineStore('cart', () => {
     //计算属性
     const allCount = computed(() => cartList.value.reduce((a, c) => a + c.count, 0))  //a就是sum c是新商品
     const allPrice = computed(() => cartList.value.reduce((a, c) => a + c.count * c.price, 0))  //a就是sum 
-
+    const selectedCount = computed(() => cartList.value.filter(item => item.selected).reduce((a, c) => a + c.count,0))
+    const selectedPrice = computed(() => cartList.value.filter(item => item.selected).reduce((a,c)=>a+c.count*c.price,0))
 
     //全选功能
     const isAll = computed(() => cartList.value.every((item)=>item.selected))
@@ -41,6 +42,8 @@ export const useCartStore = defineStore('cart', () => {
         addCart,
         allCount,
         allPrice,
+        selectedCount,
+        selectedPrice,
         isAll,
         allCheck,
         delCart,
