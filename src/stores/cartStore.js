@@ -1,3 +1,4 @@
+import { componentPlugin } from '@/components'
 import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 
@@ -29,11 +30,19 @@ export const useCartStore = defineStore('cart', () => {
     const allCount = computed(() => cartList.value.reduce((a, c) => a + c.count, 0))  //a就是sum c是新商品
     const allPrice = computed(() => cartList.value.reduce((a, c) => a + c.count * c.price, 0))  //a就是sum 
 
+
+    //全选功能
+    const isAll = computed(() => cartList.value.every((item)=>item.selected))
+    const allCheck = (selected)=>{
+        cartList.value.forEach(item => item.selected = selected)
+    }
     return {
         cartList,
         addCart,
         allCount,
         allPrice,
+        isAll,
+        allCheck,
         delCart,
         singleCheck,
     }
