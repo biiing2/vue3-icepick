@@ -4,7 +4,7 @@ import { getDetail } from '@/apis/detail'
 import { onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { ElMessage } from 'element-plus'
-import { useCartStore } from '@/stores/carStore'
+import { useCartStore } from '@/stores/cartStore'
 
 //goods
 const goods = ref({})
