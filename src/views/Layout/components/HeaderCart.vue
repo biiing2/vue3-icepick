@@ -25,7 +25,8 @@ const cartStore = useCartStore()
               <p class="count">x{{ i.count }}</p>
             </div>
           </RouterLink>
-          <i class="iconfont icon-close-new" @click="store.delCart(i.skuId)"></i>
+          <!-- 删除的❌号 -->
+          <i class="iconfont icon-shanchu" @click="cartStore.delCart(i.skuId)"></i>
         </div>
       </div>
       <div class="foot">
@@ -163,14 +164,14 @@ const cartStore = useCartStore()
         position: absolute;
         bottom: 38px;
         right: 0;
-        opacity: 0;
+        margin-right: 5px;
+        opacity: 1;
         color: #666;
         transition: all 0.5s;
       }
 
       &:hover {
         i {
-          opacity: 1;
           cursor: pointer;
         }
       }

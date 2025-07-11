@@ -3,6 +3,7 @@ import { ref } from 'vue'
 
 export const useCartStore = defineStore('cart',()=>{
     const cartList = ref([])
+    //添加进购物车
     const addCart = (goods)=> {
         const item = cartList.value.find((item)=>goods.skuId === item.skuId)
         if(item){
@@ -11,9 +12,15 @@ export const useCartStore = defineStore('cart',()=>{
             cartList.value.push(goods)
         }
     }
+    //删除购物车的商品
+    const delCart = (skuId)=> {
+        const idx = cartList.value.findIndex((item) => skuId === item.skuId) //在购物车列表（cartList.value）中查找第一个 skuId 等于传入参数 skuId 的商品项，并返回它的索引
+        cartList.value.splice(idx,1)  //1代表这个索引的那个商品元素
+    }
     return{
         cartList,
-        addCart
+        addCart,
+        delCart
     }
 },{
     persist:true,
