@@ -2,6 +2,7 @@ import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import { useUserStore } from './userStore'
 import { insertCartAPI, findNewCartListAPI, delCartAPI } from '@/apis/cart'
+import { calendarEmits } from 'element-plus'
 
 export const useCartStore = defineStore('cart', () => {
     const userStore = useUserStore()
@@ -46,6 +47,11 @@ export const useCartStore = defineStore('cart', () => {
         }
     }
 
+    //清楚购物车 退出登录时
+    const clearCart = ()=> {
+        cartList.value = []
+    }
+
 
 
 
@@ -77,7 +83,9 @@ export const useCartStore = defineStore('cart', () => {
         isAll,
         allCheck,
         delCart,
+        clearCart,
         singleCheck,
+        updateNewList,
     }
 }, {
     persist: true,
