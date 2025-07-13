@@ -19,8 +19,8 @@ export default defineConfig({
     }),
     Components({
       //1.配置elementPlus采用sass样式配色系统
-      resolvers:[  
-      ElementPlusResolver({importStyle:"sass"}),
+      resolvers: [
+        ElementPlusResolver({ importStyle: "sass" }),
       ],
     }),
   ],
@@ -37,6 +37,8 @@ export default defineConfig({
           @use "@/styles/element/index.scss" as *;
           @use "@/styles/var.scss" as *;
         `,
+        // 避免在 var.scss 中注入自身引用
+        includePaths: ['src/styles']
       }
     }
   }
