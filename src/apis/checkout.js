@@ -1,9 +1,18 @@
 import request from "@/utils/http";
 
 
-
-export const getCheckInfoAPI = ()=> {
+//详情接口
+export const getCheckInfoAPI = () => {
     return request({
-        url:'/member/order/pre'
+        url: '/member/order/pre'
+    })
+}
+
+//创建订单
+export const creteOrderAPI = (data) => {
+    return request({
+        url: '/member/order',
+        method: 'POST',
+        data
     })
 }

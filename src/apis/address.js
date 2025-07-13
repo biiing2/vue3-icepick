@@ -18,10 +18,23 @@ export const addAddressAPI = (data) => {
 
 // 修改地址
 export const updateAddressAPI = (id, data) => {
+    console.log('修改地址API发送的数据:', data)
     return request({
         url: `/member/address/${id}`,
         method: 'PUT',
-        data
+        data: {
+            receiver: data.receiver,
+            contact: data.contact,
+            provinceCode: data.provinceCode,
+            cityCode: data.cityCode,
+            countyCode: data.countyCode,
+            address: data.address,
+            postalCode: data.postalCode,
+            addressTags: data.addressTags,
+            isDefault: data.isDefault,
+            fullLocation: data.fullLocation,
+            id: data.id
+        }
     })
 }
 
