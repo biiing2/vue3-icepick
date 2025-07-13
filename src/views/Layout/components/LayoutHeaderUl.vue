@@ -31,13 +31,13 @@ const categoryStore = useCategoryStore()
         height: 32px;
         display: inline-block;
         &:hover {
-          color: $xtxColor;
-          border-bottom: 1px solid $xtxColor;
+          color: $yxColor;
+          border-bottom: 1px solid $yxColor;
         }
       }
       .active {
-        color:$xtxColor;
-        border-bottom: 1px solid $xtxColor;
+        color:$yxColor;
+        border-bottom: 1px solid $yxColor;
       }
     }
   }

@@ -56,7 +56,7 @@
             <a href="javascript:;">搜索推荐</a>
             <a href="javascript:;">友情链接</a>
           </p>
-          <p>CopyRight © 小兔鲜儿</p>
+          <p>CopyRight © 冰点优选</p>
         </div>
       </div>
     </div>
@@ -115,7 +115,7 @@
 
       &:hover {
         .iconfont {
-          color: $xtxColor;
+          color: $yxColor;
         }
       }
 
@@ -149,7 +149,7 @@
         margin-top: 5px;
         color: #fff;
         border-radius: 2px;
-        background-color: $xtxColor;
+        background-color: $yxColor;
       }
     }
 
@@ -170,7 +170,7 @@
   }
 
   .extra {
-    background-color: #333;
+    background-color: #4F4F4F;
   }
 
   .slogan {

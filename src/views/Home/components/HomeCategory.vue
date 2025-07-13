@@ -46,7 +46,7 @@ const categoryStore = useCategoryStore()
             height: 55px;
             line-height: 55px;
             &:hover {
-                background:$xtxColor;
+                background:$yxColor;
             }
             a {
                 margin-right: 4px;

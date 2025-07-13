@@ -96,7 +96,7 @@ const { categoryData } = useCategory()
           }
 
           &:hover {
-            color: $xtxColor;
+            color: $yxColor;
           }
         }
       }

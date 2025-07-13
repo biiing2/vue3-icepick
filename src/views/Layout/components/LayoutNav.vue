@@ -27,7 +27,7 @@ const confirm = ()=> {
             </el-popconfirm>
           </li>
           <li><a href="javascript:;" @click="router.push('/member/order')">我的订单</a></li>
-          <li><a href="javascript:;" @click="router.push('/member/user')">会员中心</a></li>
+          <li><a href="javascript:;" @click="router.push('/member')">会员中心</a></li>
         </template>
         <template v-else>
           <li><a href="javascript:;" @click="$router.push('/login')">请先登录</a></li>
@@ -42,7 +42,7 @@ const confirm = ()=> {
 
 <style scoped lang="scss">
 .app-topnav {
-  background: #333;
+  background: #4F4F4F;
   ul {
       display: flex;
       height: 53px;
@@ -61,7 +61,7 @@ const confirm = ()=> {
           }
           //& 表示父亲 即a：hover  鼠标经过a颜色变化
           &:hover {
-          color: $xtxColor;
+          color: $yxColor;
           }
         }
        //第一个li不会有左边框 第一个li之后的所有同级li都有左边框

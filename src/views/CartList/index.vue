@@ -139,7 +139,7 @@ const singleCheck = (i,selected)=>{
     text-align: center;
 
     a {
-      color: $xtxColor;
+      color: $yxColor;
     }
 
     .xtx-numbox {
@@ -153,7 +153,7 @@ const singleCheck = (i,selected)=>{
   }
 
   .green {
-    color: $xtxColor;
+    color: $yxColor;
   }
 
   .f16 {

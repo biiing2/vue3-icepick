@@ -151,7 +151,7 @@ const doLogin = ()=>{
 
     i {
       font-size: 14px;
-      color: $xtxColor;
+      color: $yxColor;
       letter-spacing: -5px;
     }
   }
@@ -221,7 +221,7 @@ const doLogin = ()=>{
     text-align: right;
 
     a {
-      color: $xtxColor;
+      color: $yxColor;
 
       i {
         font-size: 14px;
@@ -260,12 +260,12 @@ const doLogin = ()=>{
           width: 100%;
 
           &.error {
-            border-color: $priceColor;
+            border-color: $yxColor;
           }
 
           &.active,
           &:focus {
-            border-color: $xtxColor;
+            border-color: $yxColor;
           }
         }
 
@@ -288,7 +288,7 @@ const doLogin = ()=>{
         position: absolute;
         font-size: 12px;
         line-height: 28px;
-        color: $priceColor;
+        color: $yxColor;
 
         i {
           font-size: 14px;
@@ -310,7 +310,7 @@ const doLogin = ()=>{
       color: #fff;
       text-align: center;
       line-height: 40px;
-      background: $xtxColor;
+      background: $yxColor;
 
       &.disabled {
         background: #cfcdcd;
@@ -334,7 +334,7 @@ const doLogin = ()=>{
 }
 
 .subBtn {
-  background: $xtxColor;
+  background: $yxColor;
   width: 100%;
   color: #fff;
 }

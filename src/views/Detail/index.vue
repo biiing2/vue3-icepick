@@ -282,13 +282,13 @@ const addCart = ()=> {
 
             &::before {
               content: "•";
-              color: $xtxColor;
+              color: $yxColor;
               margin-right: 2px;
             }
           }
 
           a {
-            color: $xtxColor;
+            color: $yxColor;
           }
         }
       }
@@ -330,13 +330,13 @@ const addCart = ()=> {
           margin-top: 10px;
 
           i {
-            color: $xtxColor;
+            color: $yxColor;
             font-size: 14px;
             margin-right: 2px;
           }
 
           &:hover {
-            color: $xtxColor;
+            color: $yxColor;
             cursor: pointer;
           }
         }

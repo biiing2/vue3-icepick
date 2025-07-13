@@ -38,7 +38,7 @@ onMounted(() => {
 
 <style scoped lang='scss'>
 .home-product {
-  background: #fff;
+  background: $yxColor;
   margin-top: 20px;
   .sub {
     margin-bottom: 2px;
@@ -49,7 +49,7 @@ onMounted(() => {
       border-radius: 4px;
 
       &:hover {
-        background: $xtxColor;
+        background: $yxColor;
         color: #fff;
       }
 

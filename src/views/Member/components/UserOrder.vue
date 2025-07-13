@@ -274,7 +274,7 @@ const getOrderStateText = (state) => {
         width: 120px;
 
         .green {
-          color: $xtxColor;
+          color: $yxColor;
         }
       }
 
@@ -293,7 +293,7 @@ const getOrderStateText = (state) => {
           display: block;
 
           &:hover {
-            color: $xtxColor;
+            color: $yxColor;
           }
         }
       }

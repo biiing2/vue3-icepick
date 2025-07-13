@@ -1,5 +1,5 @@
 import ImageView from '@/components/ImageView/index.vue'
-import Sku from '@/components/XtxSku/index.vue'
+import Sku from '@/components/Sku/index.vue'
 
 
 

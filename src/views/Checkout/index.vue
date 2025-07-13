@@ -727,7 +727,7 @@ const setDefaultAddress = async (addressId) => {
     }
 
     >a {
-      color: $xtxColor;
+      color: $yxColor;
       width: 160px;
       text-align: center;
       height: 90px;
@@ -820,7 +820,7 @@ const setDefaultAddress = async (addressId) => {
 
   &.active,
   &:hover {
-    border-color: $xtxColor;
+    border-color: $yxColor;
   }
 }
 
@@ -880,8 +880,8 @@ const setDefaultAddress = async (addressId) => {
 
     &.active,
     &:hover {
-      border-color: $xtxColor;
-      background: lighten($xtxColor, 50%);
+      border-color: $yxColor;
+      background: lighten($yxColor, 50%);
       transform: translateY(-2px);
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     }
@@ -907,7 +907,7 @@ const setDefaultAddress = async (addressId) => {
 }
 
 .default-tag {
-  background: $xtxColor;
+  background: $yxColor;
   color: white;
   padding: 2px 6px;
   border-radius: 2px;

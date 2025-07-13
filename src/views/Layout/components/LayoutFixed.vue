@@ -72,7 +72,7 @@ const categoryStore = useCategoryStore()
     display: flex;
     text-align: center;
     padding-left: 40px;
-    border-left: 2px solid $xtxColor;
+    border-left: 2px solid $yxColor;
 
     a {
       width: 38px;
@@ -81,7 +81,7 @@ const categoryStore = useCategoryStore()
       line-height: 1;
 
       &:hover {
-        color: $xtxColor;
+        color: $yxColor;
       }
     }
   }
@@ -106,14 +106,14 @@ const categoryStore = useCategoryStore()
       display: inline-block;
 
       &:hover {
-        color: $xtxColor;
-        border-bottom: 1px solid $xtxColor;
+        color: $yxColor;
+        border-bottom: 1px solid $yxColor;
       }
     }
 
     .active {
-      color: $xtxColor;
-      border-bottom: 1px solid $xtxColor;
+      color: $yxColor;
+      border-bottom: 1px solid $yxColor;
     }
   }
 }
