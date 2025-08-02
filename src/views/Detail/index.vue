@@ -56,7 +56,7 @@ const addCart = ()=> {
 </script>
 
 <template>
-    <div class="xtx-goods-page">
+    <div class="yx-goods-page">
         <div class="container" v-if="goods.details">
             <!-- 面包屑 -->
             <div class="bread-container">
@@ -170,7 +170,7 @@ const addCart = ()=> {
 </template>
 
 <style scoped lang='scss'>
-.xtx-goods-page {
+.yx-goods-page {
   .goods-info {
     min-height: 600px;
     background: #fff;

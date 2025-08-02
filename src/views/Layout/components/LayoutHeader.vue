@@ -7,7 +7,7 @@ import HeaderCart from './HeaderCart.vue';
   <header class='app-header'>
     <div class="container">
       <h1 class="logo">
-        <RouterLink to="/">小兔鲜</RouterLink>
+        <RouterLink to="/">冰点优选</RouterLink>
       </h1>
 
       <LayoutHeaderUl></LayoutHeaderUl>

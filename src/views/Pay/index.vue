@@ -23,7 +23,7 @@ const payUrl = `${baseURL}pay/aliPay?orderId=${route.query.id}&redirect=${redire
 
 
 <template>
-  <div class="xtx-pay-page">
+  <div class="yx-pay-page">
     <div class="container">
       <!-- 付款信息 -->
       <div class="pay-info">
@@ -59,7 +59,7 @@ const payUrl = `${baseURL}pay/aliPay?orderId=${route.query.id}&redirect=${redire
 </template>
 
 <style scoped lang="scss">
-.xtx-pay-page {
+.yx-pay-page {
   margin-top: 20px;
 }
 

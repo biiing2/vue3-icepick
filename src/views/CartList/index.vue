@@ -11,7 +11,7 @@ const singleCheck = (i,selected)=>{
 </script>
 
 <template>
-  <div class="xtx-cart-page">
+  <div class="yx-cart-page">
     <div class="container m-top-20">
       <div class="cart">
         <table>
@@ -92,7 +92,7 @@ const singleCheck = (i,selected)=>{
 </template>
 
 <style scoped lang="scss">
-.xtx-cart-page {
+.yx-cart-page {
   margin-top: 20px;
 
   .cart {
@@ -142,7 +142,7 @@ const singleCheck = (i,selected)=>{
       color: $yxColor;
     }
 
-    .xtx-numbox {
+    .yx-numbox {
       margin: 0 auto;
       width: 120px;
     }
@@ -191,7 +191,7 @@ const singleCheck = (i,selected)=>{
     justify-content: space-between;
     padding: 0 30px;
 
-    .xtx-checkbox {
+    .yx-checkbox {
       color: #999;
     }
 

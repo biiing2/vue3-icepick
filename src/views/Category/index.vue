@@ -109,7 +109,7 @@ const { categoryData } = useCategory()
     position: relative;
 
     .head {
-      .xtx-more {
+      .yx-more {
         position: absolute;
         top: 20px;
         right: 20px;

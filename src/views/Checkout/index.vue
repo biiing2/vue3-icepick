@@ -431,7 +431,7 @@ const setDefaultAddress = async (addressId) => {
 </script>
 
 <template>
-  <div class="xtx-pay-checkout-page">
+  <div class="yx-pay-checkout-page">
     <div class="container">
       <div class="wrapper">
         <!-- 收货地址 -->
@@ -668,7 +668,7 @@ const setDefaultAddress = async (addressId) => {
 </template>
 
 <style scoped lang="scss">
-.xtx-pay-checkout-page {
+.yx-pay-checkout-page {
   margin-top: 20px;
 
   .wrapper {
