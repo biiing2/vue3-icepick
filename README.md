@@ -2,6 +2,25 @@
 
 一个基于 Vue3 + Vite + Element Plus 的现代化电商前端项目，提供完整的购物体验。
 
+## 📸 项目预览
+
+### 🏠 首页展示
+![首页](docs/images/homepage.png)
+
+### 🛍️ 商品分类
+![商品分类](docs/images/category.png)
+
+### 📱 商品详情
+![商品详情](docs/images/detail.png)
+
+### 🛒 购物车
+![购物车](docs/images/cart.png)
+
+### 👤 用户中心
+![用户中心](docs/images/member.png)
+
+*更多页面截图请查看 [docs/images/](docs/images/) 文件夹*
+
 ## ✨ 功能特性
 
 - 🏠 **首页展示** - 轮播图、新鲜好物、人气推荐、商品分类
